@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pebble Genius: a quiet pond full of logic puzzles</title>
+<meta name="description" content="Learn one small idea, try it with your hands, then use it in puzzles. For iPhone and iPad.">
+<meta name="theme-color" content="#1b4f57">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pebble Genius: a quiet pond full of logic puzzles">
+<meta property="og:description" content="Learn one small idea, try it with your hands, then use it in puzzles. For iPhone and iPad.">
+<meta property="og:image" content="https://draftwell-apps.github.io/pebblegenius-site/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A painted pond with seven flowers along a river, and two koi.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="pond.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="bar"><a class="name" href="./"><img src="assets/icon.png" alt="" width="36" height="36">Pebble Genius</a>
+<nav aria-label="Pages"><a href="./" aria-current="page">Overview</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<main id="main">
+<section class="hero" aria-labelledby="t">
+<div class="words">
+<p class="kicker">For iPhone &amp; iPad</p>
+<h1 id="t">A quiet pond full of logic puzzles</h1>
+<p class="lead">Learn one small idea, try it with your hands, then use it in puzzles that grow with you.</p>
+<p class="act"><a class="btn main" href="#try">Try a puzzle</a><a class="btn quiet" href="support.html">Support</a></p>
+<p class="facts">Coming to the App Store. Free to download. No ads, no account.</p>
+</div>
+<nav class="bank" aria-label="The seven streams"><a class="flower " href="#patterns" style="--ox:-1.0792;--oy:-1.0792;--w:2.175;--h:2.225;--x:8.5%;--y:88%;--s:1;--nx:13%;--ny:14%;--ns:0.96"><img src="assets/flower-patterns.webp" alt="" width="261" height="267"><span class="name-of">Patterns</span></a><a class="flower " href="#logic" style="--ox:-1.05;--oy:-1.0792;--w:2.1;--h:2.2042;--x:26%;--y:80%;--s:1.08;--nx:43%;--ny:21%;--ns:1"><img src="assets/flower-logic.webp" alt="" width="252" height="264"><span class="name-of">Logic</span></a><a class="flower " href="#grids" style="--ox:-1.0625;--oy:-1.125;--w:2.125;--h:2.2292;--x:43.5%;--y:81.5%;--s:0.95;--nx:74%;--ny:25%;--ns:0.95"><img src="assets/flower-grids.webp" alt="" width="255" height="268"><span class="name-of">Grids</span></a><a class="flower " href="#space" style="--ox:-1.0667;--oy:-1.0667;--w:2.2333;--h:2.2708;--x:58.5%;--y:68%;--s:1.08;--nx:90%;--ny:48%;--ns:1"><img src="assets/flower-space.webp" alt="" width="268" height="272"><span class="name-of">Space</span></a><a class="flower " href="#moves" style="--ox:-1.1958;--oy:-0.9833;--w:2.3917;--h:2.0875;--x:69%;--y:46%;--s:1.12;--nx:62%;--ny:63%;--ns:0.98"><img src="assets/flower-moves.webp" alt="" width="287" height="250"><span class="name-of">Moves</span></a><a class="flower " href="#count" style="--ox:-0.9875;--oy:-1.125;--w:2.0125;--h:2.2292;--x:81%;--y:28.5%;--s:1.02;--nx:34%;--ny:73%;--ns:0.94"><img src="assets/flower-count.webp" alt="" width="242" height="268"><span class="name-of">Counting</span></a><a class="flower " href="#words" style="--ox:-0.7042;--oy:-1.1042;--w:1.7083;--h:2.2083;--x:93.6%;--y:21.5%;--s:0.95;--nx:9%;--ny:82%;--ns:0.9"><img src="assets/flower-words.webp" alt="" width="205" height="265"><span class="name-of">Words</span></a></nav>
+<button class="still" type="button" hidden></button>
+</section>
+
+<section class="try paper" id="try" aria-labelledby="try-t"><div class="wide">
+<div class="side"><h2 id="try-t">Go on, try one</h2>
+<p>Five real puzzles from the app. Solve one at the first try, and the pebble is yours.</p>
+<ul class="tray" aria-label="Your pebbles"><li><img src="assets/pebble-empty.webp" alt="" width="48" height="40"><span class="sr">Puzzle 1: not solved yet</span></li><li><img src="assets/pebble-empty.webp" alt="" width="48" height="40"><span class="sr">Puzzle 2: not solved yet</span></li><li><img src="assets/pebble-empty.webp" alt="" width="48" height="40"><span class="sr">Puzzle 3: not solved yet</span></li><li><img src="assets/pebble-empty.webp" alt="" width="48" height="40"><span class="sr">Puzzle 4: not solved yet</span></li><li><img src="assets/pebble-empty.webp" alt="" width="48" height="40"><span class="sr">Puzzle 5: not solved yet</span></li></ul></div>
+<div class="pool"><p class="from" aria-hidden="true"></p>
+<h3 class="ask" tabindex="-1"></h3>
+<canvas class="scene" role="img" aria-label=""></canvas>
+<div class="options" role="group" aria-label="Choose an answer"></div>
+<div class="say"><p class="why" role="status"></p><div class="after"></div></div>
+<noscript><h3 class="ask">Which picture comes next?</h3>
+<img src="assets/puzzle-first.webp" width="554" height="106" alt="A filled arrow pointing right, a striped one pointing down, a filled one pointing left, a striped one pointing up, and a question mark. Each has one dot.">
+<details><summary>See the answer</summary><p>A filled arrow pointing right. Each time the arrow turns a quarter turn clockwise, and the pattern changes too.</p></details></noscript>
+</div></div></section>
+
+<section class="streams" id="streams" aria-labelledby="streams-t"><div class="wide">
+<h2 id="streams-t">Seven streams to follow</h2>
+<p class="lead">Each is one way of thinking. Start with the one that makes you curious. The first idea of each stream is free.</p>
+<ol class="run">
+<li id="patterns" class="stop"><span class="flower " style="--ox:-1.0792;--oy:-1.0792;--w:2.175;--h:2.225;" aria-hidden="true"><img src="assets/flower-patterns.webp" alt="" width="261" height="267"></span>
+<div class="say"><h3>Patterns</h3><p>Spot the rule, then see what comes next.</p></div>
+<img class="shot" src="assets/puzzle-patterns.webp" alt="A square of nine pictures, one of them missing." width="291" height="291" loading="lazy"></li>
+<li id="logic" class="stop"><span class="flower " style="--ox:-1.05;--oy:-1.0792;--w:2.1;--h:2.2042;" aria-hidden="true"><img src="assets/flower-logic.webp" alt="" width="252" height="264"></span>
+<div class="say"><h3>Logic</h3><p>Follow the clues until one answer is left.</p></div>
+<img class="shot" src="assets/puzzle-logic.webp" alt="A chart of four children and four things, with crosses for “no”." width="390" height="255" loading="lazy"></li>
+<li id="grids" class="stop"><span class="flower " style="--ox:-1.0625;--oy:-1.125;--w:2.125;--h:2.2292;" aria-hidden="true"><img src="assets/flower-grids.webp" alt="" width="255" height="268"></span>
+<div class="say"><h3>Grids</h3><p>Fill every box so that all the rules hold.</p></div>
+<img class="shot" src="assets/puzzle-grids.webp" alt="A map of areas to paint filled, striped or dotted." width="410" height="276" loading="lazy"></li>
+<li id="space" class="stop"><span class="flower " style="--ox:-1.0667;--oy:-1.0667;--w:2.2333;--h:2.2708;" aria-hidden="true"><img src="assets/flower-space.webp" alt="" width="268" height="272"></span>
+<div class="say"><h3>Space</h3><p>Fold, turn and count what you cannot see.</p></div>
+<img class="shot" src="assets/puzzle-space.webp" alt="A pile of blocks, seen from a corner." width="204" height="256" loading="lazy"></li>
+<li id="moves" class="stop"><span class="flower " style="--ox:-1.1958;--oy:-0.9833;--w:2.3917;--h:2.0875;" aria-hidden="true"><img src="assets/flower-moves.webp" alt="" width="287" height="250"></span>
+<div class="say"><h3>Moves</h3><p>Plan the steps, or start from the end.</p></div>
+<img class="shot" src="assets/puzzle-moves.webp" alt="Dots joined by lines, to be drawn in one go." width="384" height="238" loading="lazy"></li>
+<li id="count" class="stop"><span class="flower " style="--ox:-0.9875;--oy:-1.125;--w:2.0125;--h:2.2292;" aria-hidden="true"><img src="assets/flower-count.webp" alt="" width="242" height="268"></span>
+<div class="say"><h3>Counting</h3><p>List, balance and compare, and miss none.</p></div>
+<img class="shot" src="assets/puzzle-count.webp" alt="Level scales with pebbles on one side, boxes and pebbles on the other." width="399" height="86" loading="lazy"></li>
+<li id="words" class="stop"><span class="flower " style="--ox:-0.7042;--oy:-1.1042;--w:1.7083;--h:2.2083;" aria-hidden="true"><img src="assets/flower-words.webp" alt="" width="205" height="265"></span>
+<div class="say"><h3>Words</h3><p>Read strange signs and crack codes.</p></div>
+<img class="shot" src="assets/puzzle-words.webp" alt="Five signs made of parts, four with their meaning." width="430" height="265" loading="lazy"></li>
+</ol></div></section>
+
+<section class="grow paper" id="grow" aria-labelledby="grow-t"><div class="wide">
+<h2 id="grow-t">How an idea grows</h2>
+<p class="lead">You learn one idea at a time. As ideas are learned, the flower of their stream opens.</p>
+<ol class="run">
+<li><div class="host" data-stage="1" aria-hidden="true"><img src="assets/lotus-1.webp" alt="" loading="lazy"></div><h3>See it</h3><p>A small picture shows the idea.</p></li>
+<li><div class="host" data-stage="2" aria-hidden="true"><img src="assets/lotus-2.webp" alt="" loading="lazy"></div><h3>Try it</h3><p>Move the pieces and watch what happens.</p></li>
+<li><div class="host" data-stage="3" aria-hidden="true"><img src="assets/lotus-3.webp" alt="" loading="lazy"></div><h3>Solve it</h3><p>Every right answer says why it is right.</p></li>
+<li><div class="host" data-stage="4" aria-hidden="true"><img src="assets/lotus-4.webp" alt="" loading="lazy"></div><h3>Go further</h3><p>White pebbles for easy, jade for harder, coral for hardest.</p></li>
+<li><div class="host" data-stage="5" aria-hidden="true"><img src="assets/lotus-5.webp" alt="" loading="lazy"></div><h3>Keep it</h3><p>Right five times in a row, up to the hardest, and it is learned.</p></li>
+</ol></div></section>
+
+<section class="calm" id="calm" aria-labelledby="calm-t"><div class="wide">
+<div class="broken"><h2 id="calm-t">Calm by design</h2>
+<p class="big">A wrong choice leaves a broken pebble and a friendly reason. No red cross.</p>
+<p>Whole pebbles are never taken away. Solve the same idea again at the first try, and a broken pebble is mended with a line of gold.</p>
+<div class="halves" aria-hidden="true"><img src="assets/pebble-half-big.webp" alt="" loading="lazy" width="290" height="265"><img src="assets/pebble-mended-big.webp" alt="" loading="lazy" width="197" height="180"></div></div>
+<ul class="promises">
+<li><h3>It knows when to rest</h3><p>You choose how long to play. Then the pond takes a break.</p></li>
+<li><h3>No ads, no account</h3><p>Type a name and start.</p></li>
+<li><h3>Nothing is sent to us</h3><p>Names and progress stay on the device.</p></li>
+<li><h3>It works offline</h3><p>On a train, on a hill, anywhere.</p></li>
+<li><h3>Room for six</h3><p>Each name has its own progress and, if wanted, a passcode.</p></li>
+<li><h3>No ranking</h3><p>Nobody is compared with anybody.</p></li>
+</ul></div></section>
+
+<section class="devices paper" id="devices" aria-labelledby="devices-t"><div class="wide">
+<h2 id="devices-t">One pond, two sizes</h2>
+<p class="lead">On iPhone and iPad, each page is laid out for the screen it is on.</p>
+<div class="set">
+<div class="dev ipad"><img src="assets/app-ipad.webp" alt="The app on an iPad: a grid puzzle with four answers." width="900" height="1288" loading="lazy"></div>
+<div class="dev iphone"><img src="assets/app-iphone.webp" alt="The app on an iPhone: a sheet of paper is folded and punched." width="590" height="1279" loading="lazy"></div>
+</div></div></section>
+
+<section class="close" aria-labelledby="close-t"><div class="wide">
+<img class="lotus" src="assets/lotus-5.webp" alt="" width="285" height="291" loading="lazy">
+<h2 id="close-t">Coming to the App Store</h2>
+<p class="lead">It will be free to download. Until then, five puzzles are waiting on this page.</p>
+<p class="act"><a class="btn main" href="#try">Try a puzzle</a></p>
+<img class="koi one" src="assets/koi-1.webp" alt="" loading="lazy"><img class="koi two" src="assets/koi-2.webp" alt="" loading="lazy">
+</div></section>
+</main>
+<footer class="foot"><div class="wide"><p>© 2026 Pebble Genius</p><nav aria-label="More"><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a><a href="mailto:draftwell.apps@gmail.com">draftwell.apps@gmail.com</a></nav></div></footer>
+</body>
+</html>
