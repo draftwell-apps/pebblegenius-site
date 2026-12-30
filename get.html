@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Get Pebble Genius</title>
+<script>
+// iPads call themselves Macs; Apple's address is right for all three.
+(() => {
+  const who = navigator.userAgent, play = "";
+  if (/Android/i.test(who)) { if (play) location.replace(play); }
+  else if (/iPhone|iPad|iPod|Macintosh/.test(who)) location.replace("https://apps.apple.com/app/id6852745379");
+  else location.replace('./#get');
+})();
+</script>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="go">
+<main class="close"><div class="wide">
+<img class="lotus" src="assets/lotus-5.webp" alt="" width="285" height="291">
+<h1>Get Pebble Genius</h1>
+<p class="lead">For iPhone and iPad. Free to download.</p>
+<p class="stores"><a class="badge" href="https://apps.apple.com/app/id6852745379"><img src="assets/badge-app-store.svg" alt="Download on the App Store" width="168" height="56"></a></p>
+<p><a href="./">See what it is</a></p>
+</div></main>
+</body>
+</html>

@@ -200,6 +200,20 @@ section > canvas.river { z-index: 0; }
 .close .lotus { width: clamp(190px, 20vw, 285px); margin: 0 auto 8px; }
 .close .lead { margin: 14px auto 28px; color: var(--mist); }
 .close .act { justify-content: center; }
+/* the stores' badges and the QR code; the code only where a phone can be pointed at the screen */
+.stores { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 18px 24px; }
+.badge { display: block; flex: none; }
+.badge.google { margin: -13px -14px; }
+.scan { display: none; }
+@media (hover: hover) and (pointer: fine) and (min-width: 700px) {
+  .scan { display: flex; align-items: center; justify-content: center; gap: 22px; width: fit-content; margin: 40px auto 0; text-align: left; }
+  .scan img { border-radius: 12px; }
+  .scan span { max-width: 12em; color: var(--mist); }
+}
+.credit { flex-basis: 100%; font-size: 14px; }
+.go .close { min-height: 100vh; padding-top: 72px; }
+.go h1 { font-size: clamp(34px, 4.2vw, 60px); }
+.go p:last-child { margin-top: 28px; }
 .close .koi { position: absolute; width: clamp(110px, 11vw, 160px); }
 .close .one { left: 4%; top: 48%; transform: rotate(-28deg); }
 .close .two { right: 4%; top: 2%; transform: rotate(24deg); }
